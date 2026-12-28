@@ -1,0 +1,314 @@
+{
+  "id": "7722954429099527476",
+  "desc": "Me at anyone's house because I'm shy",
+  "createTime": "1798140462",
+  "scheduleTime": 0,
+  "video": {
+    "id": "7722954429099527476",
+    "height": 540,
+    "width": 606,
+    "duration": 8,
+    "ratio": "540p",
+    "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogkIgEgARIHIrAcft74LIXjhfjdDEBFqUoOBSb~tplv-tiktokx-origin.image?dr=9636&x-expires=1798671600&x-signature=1ozbBbTFoE9jtblRIoaAv6c0xuI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "originCover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogI0LRBrRLtcIFbRg4IDjgAEUjBfAqo7HIkfEX~tplv-tiktokx-origin.image?dr=9636&x-expires=1798671600&x-signature=BFTnPJ8JY%2FziOXr%2By8Fe7ilMmQg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "dynamicCover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oIRWGeBVIIJoQG5HRBWALCeaQejuA33whDjzOB~tplv-tiktokx-origin.image?dr=9636&x-expires=1798671600&x-signature=KTX%2B2kDEqsBxHIdjijAJgaokBDk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "playAddr": "https://v16-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037c001/oQuIeWHRRL3wACo4OWBVjyA2RIQeeDHGIa5HP2/?a=1988&bti=ODszNWYuMDE6&&bt=238&ft=aEeq8qT0mIoPD12xUBgS3wU0o_AbMeF~O5&mime_type=video_mp4&rc=MztlOWQ3NjxoZWY0NDtoZ0BpMzZ3Omo5cmRxZjMzODczNEBgM2E2YjAuXjMxYmNjYF4wYSNwa2xeMmRrMWphLS1kMTFzcw%3D%3D&expire=1798674993&l=20261228235625DD509023C138120C82C2&ply_type=2&policy=2&signature=3f8166c38ca0d1ce9ce3d39991ec0797&tk=tt_chain_token&btag=e050b0000",
+    "downloadAddr": "https://v16-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037c001/o8IfBHfDUIgFRbrEoIg4cLjXwBMASEIbFJPqEg/?a=1988&bti=ODszNWYuMDE6&&bt=379&ft=aEeq8qT0mIoPD12xUBgS3wU0o_AbMeF~O5&mime_type=video_mp4&rc=Nzc4OjdlZ2Q8ZGY1Nmg2OUBpMzZ3Omo5cmRxZjMzODczNEA0NDExX181X2AxNWBjYDEyYSNwa2xeMmRrMWphLS1kMTFzcw%3D%3D&expire=1798674993&l=20261228235625DD509023C138120C82C2&ply_type=2&policy=2&signature=a11fc13b5d44a8509bd47c5526fe84be&tk=tt_chain_token&btag=e040b0000",
+    "shareCover": [
+      ""
+    ],
+    "reflowCover": "",
+    "bitrate": 243733,
+    "encodedType": "normal",
+    "format": "mp4",
+    "videoQuality": "lower",
+    "encodeUserTag": "",
+    "codecType": "h264",
+    "definition": "540p",
+    "subtitleInfos": [],
+    "zoomCover": {
+      "240": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogkIgEgARIHIrAcft74LIXjhfjdDEBFqUoOBSb~tplv-photomode-zoomcover:240:240.jpeg?dr=9616&x-expires=1798671600&x-signature=Uk%2FQDxEnKn1DmGB%2FTkYWOIa4K7M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5&ftpl=1",
+      "480": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogkIgEgARIHIrAcft74LIXjhfjdDEBFqUoOBSb~tplv-photomode-zoomcover:480:480.jpeg?dr=9616&x-expires=1798671600&x-signature=Db72neMap8c8JWWDqUl%2F1ha%2FKx8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5&ftpl=1",
+      "720": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogkIgEgARIHIrAcft74LIXjhfjdDEBFqUoOBSb~tplv-photomode-zoomcover:720:720.jpeg?dr=9616&x-expires=1798671600&x-signature=3hv8TvRSmwdPVRX6HicELz0uqcc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5&ftpl=1",
+      "960": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogkIgEgARIHIrAcft74LIXjhfjdDEBFqUoOBSb~tplv-photomode-zoomcover:960:960.jpeg?dr=9616&x-expires=1798671600&x-signature=jmF4U4eUQUJgc%2B8yddC2gNrCIxg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5&ftpl=1"
+    },
+    "volumeInfo": {
+      "Loudness": -20.3,
+      "Peak": 0.28184
+    },
+    "bitrateInfo": [
+      {
+        "Bitrate": 243733,
+        "QualityType": 24,
+        "BitrateFPS": 30,
+        "GearName": "lower_540_0",
+        "PlayAddr": {
+          "DataSize": "257474",
+          "Width": 606,
+          "Height": 540,
+          "Uri": "v14044g50000dcmn4anog65ga7otn3s0",
+          "UrlList": [
+            "https://v16-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037c001/oQuIeWHRRL3wACo4OWBVjyA2RIQeeDHGIa5HP2/?a=1988&bti=ODszNWYuMDE6&&bt=238&ft=aEeq8qT0mIoPD12xUBgS3wU0o_AbMeF~O5&mime_type=video_mp4&rc=MztlOWQ3NjxoZWY0NDtoZ0BpMzZ3Omo5cmRxZjMzODczNEBgM2E2YjAuXjMxYmNjYF4wYSNwa2xeMmRrMWphLS1kMTFzcw%3D%3D&expire=1798674993&l=20261228235625DD509023C138120C82C2&ply_type=2&policy=2&signature=3f8166c38ca0d1ce9ce3d39991ec0797&tk=tt_chain_token&btag=e050b0000",
+            "https://v19-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037c001/oQuIeWHRRL3wACo4OWBVjyA2RIQeeDHGIa5HP2/?a=1988&bti=ODszNWYuMDE6&&bt=238&ft=aEeq8qT0mIoPD12xUBgS3wU0o_AbMeF~O5&mime_type=video_mp4&rc=MztlOWQ3NjxoZWY0NDtoZ0BpMzZ3Omo5cmRxZjMzODczNEBgM2E2YjAuXjMxYmNjYF4wYSNwa2xeMmRrMWphLS1kMTFzcw%3D%3D&expire=1798674993&l=20261228235625DD509023C138120C82C2&ply_type=2&policy=2&signature=3f8166c38ca0d1ce9ce3d39991ec0797&tk=tt_chain_token&btag=e050b0000",
+            "https://www.tiktok.com/aweme/v1/play/?faid=1988&file_id=3daec8f1f1ec4b6ea91334ea96db68c0&is_play_url=1&item_id=7722954429099527476&line=0&ply_type=2&pt=dGlrdG9rLndlYmFyY2guZ2F0ZXdheSYvQG9iYW1hc2xlZnRudXQ2MTcvdmlkZW8vNzcyMjk1NDQyOTA5OTUyNzQ3NiYyMDI2MTIyODIzNTYyNURENTA5MDIzQzEzODEyMEM4MkMyJjE3OTg1MDIxODUmOGVlZjVjM2Y4MjQ4&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLmRkZDAxMzYxMGU2MzAwODU2NmRjMWU0Yzk3ZDRlZGRj&tk=tt_chain_token&video_id=v14044g50000dcmn4anog65ga7otn3s0"
+          ],
+          "UrlKey": "v14044g50000dcmn4anog65ga7otn3s0_h264_540p_243733",
+          "FileHash": "e41b28d02e0697a3404f974b2b16b54c",
+          "FileCs": "c:0-8653-8e43"
+        },
+        "CodecType": "h264",
+        "MVMAF": "{\"v2.0\": {\"srv1\": {\"v1080\": 86.966, \"v960\": 87.693, \"v864\": 88.892, \"v720\": 91.735}, \"ori\": {\"v1080\": 77.424, \"v960\": 79.638, \"v864\": 82.837, \"v720\": 84.949}}}",
+        "Format": "mp4",
+        "VideoExtra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 53577}, {\\\"time\\\": 2, \\\"offset\\\": 78586}, {\\\"time\\\": 3, \\\"offset\\\": 115829}, {\\\"time\\\": 4, \\\"offset\\\": 146787}, {\\\"time\\\": 5, \\\"offset\\\": 178139}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 86.966, \\\"v960\\\": 87.693, \\\"v864\\\": 88.892, \\\"v720\\\": 91.735}, \\\"ori\\\": {\\\"v1080\\\": 77.424, \\\"v960\\\": 79.638, \\\"v864\\\": 82.837, \\\"v720\\\": 84.949}}}\",\"ufq\":\"\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"25b3faebdda74a9e438e851988a6efcc\",\"dec_info\":\"\",\"gearvqm\":\"\",\"audio_bit_rate\":32709,\"audio_target_bitrate\":0,\"audio_profile\":\"aac_he_v2\",\"audio_usertag\":\"\"}"
+      },
+      {
+        "Bitrate": 164283,
+        "QualityType": 28,
+        "BitrateFPS": 30,
+        "GearName": "adapt_540_1",
+        "PlayAddr": {
+          "DataSize": "173545",
+          "Width": 606,
+          "Height": 540,
+          "Uri": "v14044g50000dcmn4anog65ga7otn3s0",
+          "UrlList": [
+            "https://v16-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037c001/o8HujuwuWQoSIeDB3CWLskRIIOGFRwA3VAerZe/?a=1988&bti=ODszNWYuMDE6&&bt=160&ft=aEeq8qT0mIoPD12xUBgS3wU0o_AbMeF~O5&mime_type=video_mp4&rc=aTo8OjxlZ2Y4ZzY8aTQ5aEBpMzZ3Omo5cmRxZjMzODczNEA2L18uMC02NWMxM2AxMS4zYSNwa2xeMmRrMWphLS1kMTFzcw%3D%3D&expire=1798674993&l=20261228235625DD509023C138120C82C2&ply_type=2&policy=2&signature=a39a15db54ddf46d71199990afdb8f80&tk=tt_chain_token&btag=e050b0000",
+            "https://v19-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037c001/o8HujuwuWQoSIeDB3CWLskRIIOGFRwA3VAerZe/?a=1988&bti=ODszNWYuMDE6&&bt=160&ft=aEeq8qT0mIoPD12xUBgS3wU0o_AbMeF~O5&mime_type=video_mp4&rc=aTo8OjxlZ2Y4ZzY8aTQ5aEBpMzZ3Omo5cmRxZjMzODczNEA2L18uMC02NWMxM2AxMS4zYSNwa2xeMmRrMWphLS1kMTFzcw%3D%3D&expire=1798674993&l=20261228235625DD509023C138120C82C2&ply_type=2&policy=2&signature=a39a15db54ddf46d71199990afdb8f80&tk=tt_chain_token&btag=e050b0000",
+            "https://www.tiktok.com/aweme/v1/play/?faid=1988&file_id=6e16414fc9634df58c9d0b3917b9279f&is_play_url=1&item_id=7722954429099527476&line=0&ply_type=2&pt=dGlrdG9rLndlYmFyY2guZ2F0ZXdheSYvQG9iYW1hc2xlZnRudXQ2MTcvdmlkZW8vNzcyMjk1NDQyOTA5OTUyNzQ3NiYyMDI2MTIyODIzNTYyNURENTA5MDIzQzEzODEyMEM4MkMyJjE3OTg1MDIxODUmOGVlZjVjM2Y4MjQ4&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjhkM2EzZjc5YjZjMWExM2RjNGEzZjVlMzYxMTU2MDAz&tk=tt_chain_token&video_id=v14044g50000dcmn4anog65ga7otn3s0"
+          ],
+          "UrlKey": "v14044g50000dcmn4anog65ga7otn3s0_bytevc1_540p_164283",
+          "FileHash": "f82267fd1951264ca051fe85e15196ba",
+          "FileCs": "c:0-8791-cb49"
+        },
+        "CodecType": "h265_hvc1",
+        "MVMAF": "{\"v2.0\": {\"srv1\": {\"v1080\": 94.384, \"v960\": 95.167, \"v864\": 97.094, \"v720\": 97.613}, \"ori\": {\"v1080\": 84.853, \"v960\": 86.224, \"v864\": 88.478, \"v720\": 91.159}}}",
+        "Format": "mp4",
+        "VideoExtra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 43364}, {\\\"time\\\": 2, \\\"offset\\\": 56314}, {\\\"time\\\": 3, \\\"offset\\\": 82432}, {\\\"time\\\": 4, \\\"offset\\\": 103509}, {\\\"time\\\": 5, \\\"offset\\\": 122073}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 94.384, \\\"v960\\\": 95.167, \\\"v864\\\": 97.094, \\\"v720\\\": 97.613}, \\\"ori\\\": {\\\"v1080\\\": 84.853, \\\"v960\\\": 86.224, \\\"v864\\\": 88.478, \\\"v720\\\": 91.159}}}\",\"ufq\":\"{\\\"enh\\\":42.016,\\\"playback\\\":{\\\"ori\\\":30.905,\\\"srv1\\\":40.436},\\\"src\\\":42.016,\\\"trans\\\":30.905,\\\"version\\\":\\\"v1.2\\\"}\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"50de8d0b56f9e7a37279a3ac7cc91f79\",\"dec_info\":\"\",\"gearvqm\":\"{\\\"v3.0\\\": {\\\"ori\\\": 95.393, \\\"sr20\\\": 104.362}}\",\"audio_bit_rate\":32709,\"audio_target_bitrate\":0,\"audio_profile\":\"aac_he_v2\",\"audio_usertag\":\"\",\"ps_info\":\"{\\\"vps\\\": \\\"AQwC//8BYAAAAwAAAwAAAwAAAwBdAACIJElgSA==\\\", \\\"sps\\\": \\\"AQMBYAAAAwAAAwAAAwAAAwBdAACgBMIAiHV5YgkSXJJRBM8IRERERERhHzE85f7/6/zZ/L/6/zKH5L/f/X+bP5f/X+M4QCDmoCAgIIAAAAMAgAAADwQ=\\\", \\\"pps\\\": \\\"AcElPAiQ\\\"}\",\"vq_enhance\":\"128\"}"
+      }
+    ],
+    "size": "257474",
+    "VQScore": "38.95",
+    "claInfo": {
+      "hasOriginalAudio": true,
+      "enableAutoCaption": true,
+      "captionInfos": [],
+      "noCaptionReason": 3
+    },
+    "videoID": "v14044g50000dcmn4anog65ga7otn3s0",
+    "PlayAddrStruct": {
+      "DataSize": "257474",
+      "Width": 606,
+      "Height": 540,
+      "Uri": "v14044g50000dcmn4anog65ga7otn3s0",
+      "UrlList": [
+        "https://v16-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037c001/oQuIeWHRRL3wACo4OWBVjyA2RIQeeDHGIa5HP2/?a=1988&bti=ODszNWYuMDE6&&bt=238&ft=aEeq8qT0mIoPD12xUBgS3wU0o_AbMeF~O5&mime_type=video_mp4&rc=MztlOWQ3NjxoZWY0NDtoZ0BpMzZ3Omo5cmRxZjMzODczNEBgM2E2YjAuXjMxYmNjYF4wYSNwa2xeMmRrMWphLS1kMTFzcw%3D%3D&expire=1798674993&l=20261228235625DD509023C138120C82C2&ply_type=2&policy=2&signature=3f8166c38ca0d1ce9ce3d39991ec0797&tk=tt_chain_token&btag=e050b0000",
+        "https://v19-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037c001/oQuIeWHRRL3wACo4OWBVjyA2RIQeeDHGIa5HP2/?a=1988&bti=ODszNWYuMDE6&&bt=238&ft=aEeq8qT0mIoPD12xUBgS3wU0o_AbMeF~O5&mime_type=video_mp4&rc=MztlOWQ3NjxoZWY0NDtoZ0BpMzZ3Omo5cmRxZjMzODczNEBgM2E2YjAuXjMxYmNjYF4wYSNwa2xeMmRrMWphLS1kMTFzcw%3D%3D&expire=1798674993&l=20261228235625DD509023C138120C82C2&ply_type=2&policy=2&signature=3f8166c38ca0d1ce9ce3d39991ec0797&tk=tt_chain_token&btag=e050b0000",
+        "https://www.tiktok.com/aweme/v1/play/?faid=1988&file_id=3daec8f1f1ec4b6ea91334ea96db68c0&is_play_url=1&item_id=7722954429099527476&line=0&ply_type=2&pt=dGlrdG9rLndlYmFyY2guZ2F0ZXdheSYvQG9iYW1hc2xlZnRudXQ2MTcvdmlkZW8vNzcyMjk1NDQyOTA5OTUyNzQ3NiYyMDI2MTIyODIzNTYyNURENTA5MDIzQzEzODEyMEM4MkMyJjE3OTg1MDIxODUmOGVlZjVjM2Y4MjQ4&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLmRkZDAxMzYxMGU2MzAwODU2NmRjMWU0Yzk3ZDRlZGRj&tk=tt_chain_token&video_id=v14044g50000dcmn4anog65ga7otn3s0"
+      ],
+      "UrlKey": "v14044g50000dcmn4anog65ga7otn3s0_h264_540p_243733",
+      "FileHash": "e41b28d02e0697a3404f974b2b16b54c",
+      "FileCs": "c:0-8653-8e43"
+    }
+  },
+  "author": {
+    "id": "7714101886358504466",
+    "shortId": "",
+    "uniqueId": "obamasleftnut617",
+    "nickname": "obamasleftnut",
+    "avatarLarger": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/58f17240f477bc62139f35c16e923698~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=db9ed26f&x-expires=1798671600&x-signature=%2FuBbtHt%2FnePUjZiro2%2FnLxgG%2F0Q%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "avatarMedium": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/58f17240f477bc62139f35c16e923698~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f3813738&x-expires=1798671600&x-signature=dxcJsNbuO54kd%2FrzrkJ5iOZpadU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "avatarThumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/58f17240f477bc62139f35c16e923698~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=049457bf&x-expires=1798671600&x-signature=m78ScWJL1S7Ci1v2mtFm9dMKmrc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "signature": "obanma",
+    "createTime": 1796079348,
+    "verified": false,
+    "secUid": "MS4wLjABAAAAmi8s77S0GjjCyYuJxIio7S6QPXX4lbrcNnwtVi79VyFqt3dMgOB_rXe8eI52reS-",
+    "ftc": false,
+    "relation": 0,
+    "openFavorite": false,
+    "commentSetting": 0,
+    "duetSetting": 0,
+    "stitchSetting": 0,
+    "privateAccount": false,
+    "secret": false,
+    "isADVirtual": false,
+    "roomId": "",
+    "uniqueIdModifyTime": 0,
+    "ttSeller": false,
+    "downloadSetting": 0,
+    "recommendReason": "",
+    "nowInvitationCardUrl": "",
+    "nickNameModifyTime": 0,
+    "isEmbedBanned": false,
+    "canExpPlaylist": false,
+    "suggestAccountBind": false,
+    "UserStoryStatus": 1,
+    "shortDramaCreator": {}
+  },
+  "music": {
+    "id": "7722954506832956167",
+    "title": "original sound",
+    "playUrl": "https://v16m.tiktokcdn-us.com/6a6f7c8890d04b455726c188a64a609a/6b334b91/video/tos/alisg/tos-alisg-v-27dcd7/oQikjA41lBucAdaAixmrAEcAoWtfEBSAKHNwEB/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThZ8_iVXq8Zmo&mime_type=audio_mpeg&rc=anc8c2s5cmdxZjMzODU8NEBpanc8c2s5cmdxZjMzODU8NEAzbGYwMmRjMWphLS1kMS1zYSMzbGYwMmRjMWphLS1kMS1zcw%3D%3D&vvpl=1&l=20261228235625DD509023C138120C82C2&btag=e05070000",
+    "coverLarge": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/58f17240f477bc62139f35c16e923698~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=db9ed26f&x-expires=1798671600&x-signature=%2FuBbtHt%2FnePUjZiro2%2FnLxgG%2F0Q%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "coverMedium": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/58f17240f477bc62139f35c16e923698~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f3813738&x-expires=1798671600&x-signature=dxcJsNbuO54kd%2FrzrkJ5iOZpadU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "coverThumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/58f17240f477bc62139f35c16e923698~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=049457bf&x-expires=1798671600&x-signature=m78ScWJL1S7Ci1v2mtFm9dMKmrc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "authorName": "obamasleftnut",
+    "original": true,
+    "private": false,
+    "duration": 8,
+    "scheduleSearchTime": 0,
+    "collected": false,
+    "preciseDuration": {
+      "preciseDuration": 8.48975,
+      "preciseShootDuration": 8.48975,
+      "preciseAuditionDuration": 8.48975,
+      "preciseVideoDuration": 8.48975
+    },
+    "isCopyrighted": true,
+    "tt2dsp": {
+      "tt_to_dsp_song_infos": [
+        {
+          "ShowStrategy": "1",
+          "Platform": 1,
+          "SongId": "1867890271",
+          "Token": {
+            "AppleMusicToken": {
+              "DeveloperToken": "eyJhbGciOiJFUzI1NiIsImtpZCI6Ikc2Q0dLMjdWQzMifQ.eyJleHAiOjE3OTg1NDA0MDgsImlhdCI6MTc5ODI4MTIwOCwiaXNzIjoiTUo3OTdEOFU2RiJ9.N-3GrNhKEOoSwASORNQn-FVc9qqdjCTJu_wLv3HjPOjPi-JmS7w3Elc5gkuAaq7l_8qw5y1ptvYSXeHnx-0zOQ"
+            }
+          },
+          "MetaSongId": "6943027271645005826"
+        },
+        {
+          "ShowStrategy": "1",
+          "Platform": 3,
+          "SongId": "5jETlbplk10X3x5n7mCPBL",
+          "MetaSongId": "6943027271645005826"
+        }
+      ]
+    },
+    "is_unlimited_music": false,
+    "is_commerce_music": true,
+    "shoot_duration": 8
+  },
+  "challenges": [],
+  "stats": {
+    "diggCount": 1700000,
+    "shareCount": 257300,
+    "commentCount": 2469,
+    "playCount": 4800000,
+    "collectCount": "117942"
+  },
+  "statsV2": {
+    "diggCount": "1700000",
+    "shareCount": "257300",
+    "commentCount": "2469",
+    "playCount": "4800000",
+    "collectCount": "117942",
+    "repostCount": "0"
+  },
+  "warnInfo": [],
+  "originalItem": false,
+  "officalItem": false,
+  "textExtra": [],
+  "secret": false,
+  "forFriend": false,
+  "digged": false,
+  "itemCommentStatus": 0,
+  "isProhibited": false,
+  "penaltyContext": {
+    "status": 102,
+    "video_status": 10,
+    "tns_status": "102",
+    "reviewed": "1",
+    "ec_global_verdict": 1,
+    "arb_content_safety_status": 102,
+    "conclu_lifecycle_status": 1100,
+    "conclu_lifecycle_reason": 1101,
+    "conclu_calculated_time": "1798502185457",
+    "display_penalty_type": "0",
+    "display_ui_type": "0",
+    "display_policy": 0,
+    "conclu_refine_reason": "1101",
+    "aweme_type": 0,
+    "is_visitor_owner": false
+  },
+  "takeDown": 0,
+  "effectStickers": [],
+  "authorStats": {
+    "followerCount": 3352,
+    "followingCount": 0,
+    "heart": 4800000,
+    "heartCount": 4800000,
+    "videoCount": 93,
+    "diggCount": 224,
+    "friendCount": 0
+  },
+  "privateItem": false,
+  "duetEnabled": true,
+  "stitchEnabled": true,
+  "stickersOnItem": [
+    {
+      "stickerText": [
+        "Me at anyone's house because I'm shy"
+      ],
+      "stickerType": 4
+    }
+  ],
+  "isAd": false,
+  "shareEnabled": true,
+  "comments": [],
+  "duetDisplay": 0,
+  "stitchDisplay": 0,
+  "indexEnabled": true,
+  "diversificationLabels": [
+    "Comedy",
+    "Performance"
+  ],
+  "locationCreated": "GE",
+  "suggestedWords": [
+    "Super Shy",
+    "Shy People Once You Get To Know Them",
+    "Camera Shy",
+    "whos the shy one now",
+    "when i go to my friend's house",
+    "shy bf",
+    "funny videos to laugh"
+  ],
+  "contents": [
+    {
+      "desc": "Me at anyone's house because I'm shy",
+      "textExtra": []
+    }
+  ],
+  "diversificationId": 10003,
+  "collected": false,
+  "channelTags": [],
+  "item_control": {
+    "can_repost": true
+  },
+  "IsAigc": false,
+  "AIGCDescription": "",
+  "ShowAIGC": true,
+  "backendSourceEventTracking": "",
+  "CategoryType": 104,
+  "textLanguage": "en",
+  "textTranslatable": true,
+  "authorStatsV2": {
+    "followerCount": "3352",
+    "followingCount": "0",
+    "heart": "4800000",
+    "heartCount": "4800000",
+    "videoCount": "93",
+    "diggCount": "224",
+    "friendCount": "0"
+  },
+  "isReviewing": false,
+  "creatorAIComment": {
+    "hasAITopic": false,
+    "categoryList": [],
+    "eligibleVideo": false,
+    "notEligibleReason": 101
+  },
+  "user": "obamasleftnut617",
+  "date": "2026-12-24T19:27:42",
+  "post_type": "video"
+}
